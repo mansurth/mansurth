@@ -29,7 +29,7 @@ Currently working in Technical Support at the São Paulo State Department of Edu
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,java,python,git,github,linux,html,css" />
+  <img src="https://skillicons.dev/icons?i=postgres,java,python,git,github,windows,linux,html,css" />
 </p>
 
 ---
