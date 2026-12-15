@@ -61,7 +61,7 @@
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,java,python,git,github,linux,html,css" />
+  <img src="https://skillicons.dev/icons?i=postgres,java,python,git,github,windows,linux,html,css" />
 </p>
 
 ## 🎯 Foco profissional
