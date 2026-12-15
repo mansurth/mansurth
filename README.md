@@ -1,4 +1,4 @@
-~~~markdown
+
 <h1 align="center">Arthur Mansur Barros</h1>
 
 <p align="center">
@@ -124,4 +124,4 @@ Novos desafios em Banco de Dados, desenvolvimento e Cloud.
 <p align="center">
   <i>Construindo conhecimento através da prática.</i>
 </p>
-~~~
+
