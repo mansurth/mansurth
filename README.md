@@ -2,18 +2,15 @@
 <h1 align="center">Arthur Mansur Barros</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/arthur-mansur-05a617305/">
-    <img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="mailto:barrosarthur312@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
+  <a href="https://www.linkedin.com/in/arthur-mansur-05a617305/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" style="display:block"></a>&nbsp;
+  <a href="mailto:barrosarthur312@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" style="display:block"></a>
 </p>
 
 ---
 
 ## 🚀 Projetos
 
+<div align="center">
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
@@ -57,6 +54,7 @@
 </td>
 </tr>
 </table>
+</div>
 
 ---
 
@@ -71,4 +69,3 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,java,linux,aws" />
 </p>
-
