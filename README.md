@@ -2,7 +2,7 @@
 <h1 align="center">Arthur Mansur Barros</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=T%C3%A9cnico+em+Inform%C3%A1tica+para+Internet;Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Focado+em+Banco+de+Dados+e+PostgreSQL;Explorando+Cloud+Computing+e+AWS;Aprendizado+cont%C3%ADnuo+e+desenvolvimento+pr%C3%A1tico" alt="Frases animadas" />
+  <img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=21&pause=1600&color=58A6FF&center=true&vCenter=true&width=750&lines=Tecnologia+da+Informacao+%7C+Suporte+Tecnico;Banco+de+Dados+%7C+SQL+%7C+PostgreSQL;Administracao+de+Banco+de+Dados;Cloud+Computing+%7C+AWS;Desenvolvimento+de+Solucoes+Tecnologicas" alt="Áreas de atuação e foco profissional" />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 Técnico em Informática para Internet pelo IFSP e estudante de Análise e Desenvolvimento de Sistemas.
 
-Atualmente atuo com Suporte Técnico na Secretaria da Educação do Estado de São Paulo. Meu foco de desenvolvimento está em **Banco de Dados, SQL, PostgreSQL e Cloud Computing**.
+Atualmente atuo com Suporte Técnico na Secretaria da Educação do Estado de São Paulo. Direciono minha carreira para **Banco de Dados e Cloud Computing**, com foco em SQL, PostgreSQL, modelagem de dados e AWS.
 
 ---
 
@@ -36,7 +36,7 @@ Banco de dados relacional para gestão eleitoral.
 
 `PostgreSQL` `SQL` `Modelagem`
 
-<a href="https://github.com/mansurth/sistema_eleicao">Acessar projeto →</a>
+<a href="https://github.com/mansurth/eleicoes">Acessar projeto →</a>
 
 </td>
 <td width="50%" align="center" valign="top">
@@ -76,29 +76,6 @@ Simulação de fluxo de compras utilizando lógica de programação.
 
 </td>
 </tr>
-
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 👤 Sistema de Cadastro
-
-Aplicativo de gerenciamento de contatos com persistência de dados.
-
-`Java` `Android` `JSON`
-
-<a href="https://github.com/mansurth/CADASTROusuario">Acessar projeto →</a>
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### 💡 Próximos projetos
-
-Novos desafios em Banco de Dados, desenvolvimento e Cloud.
-
-`SQL` `Java` `AWS`
-
-</td>
-</tr>
 </table>
 
 ---
@@ -109,7 +86,7 @@ Novos desafios em Banco de Dados, desenvolvimento e Cloud.
   <img src="https://skillicons.dev/icons?i=postgres,java,python,c,git,github,linux,html,css" />
 </p>
 
-## 🎯 Atualmente estudando
+## 🎯 Foco profissional
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,linux,aws" />
@@ -122,6 +99,5 @@ Novos desafios em Banco de Dados, desenvolvimento e Cloud.
 ---
 
 <p align="center">
-  <i>Construindo conhecimento através da prática.</i>
+  <i>Construindo soluções através da tecnologia.</i>
 </p>
-
