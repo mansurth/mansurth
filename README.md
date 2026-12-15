@@ -2,70 +2,39 @@
 <h1 align="center">Arthur Mansur Barros</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/arthur-mansur-05a617305/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" style="display:block"></a>&nbsp;
-  <a href="mailto:barrosarthur312@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" style="display:block"></a>
+  <a href="https://www.linkedin.com/in/arthur-mansur-05a617305/"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:barrosarthur312@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-## 🚀 Projetos
+## 👤 Sobre mim
 
-<div align="center">
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
+Técnico em Informática para Internet pelo IFSP e estudante de Análise e Desenvolvimento de Sistemas na Universidade Cruzeiro do Sul.
 
-### 🗳️ Sistema de Gestão Eleitoral
+Atualmente atuo com Suporte Técnico na Secretaria da Educação do Estado de São Paulo. Tenho direcionado minha carreira para **Banco de Dados**, enquanto amplio meus conhecimentos em tecnologias como **Linux, Java e AWS**.
 
-`PostgreSQL` `SQL` `Modelagem`
+---
 
-<a href="https://github.com/mansurth/eleicoes">Acessar projeto →</a>
+## 🌎 About me
 
-</td>
-<td width="50%" align="center" valign="top">
+IT Technician graduated from IFSP and Systems Analysis and Development student at Universidade Cruzeiro do Sul.
 
-### 📚 Livraria BDS
-
-`PostgreSQL` `SQL`
-
-<a href="https://github.com/mansurth/livraria_BDS">Acessar projeto →</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center" valign="top">
-
-### 🤖 Assistente Baymax
-
-`Python` `Raspberry Pi` `IoT`
-
-<a href="https://github.com/mansurth/assistente_baymax">Acessar projeto →</a>
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### 👕 Sistema de Compra de Roupas
-
-`Java` `Arrays`
-
-<a href="https://github.com/mansurth/compra_roupas">Acessar projeto →</a>
-
-</td>
-</tr>
-</table>
-</div>
+Currently working in Technical Support at the São Paulo State Department of Education. I am focusing my career on **Database Administration**, while expanding my knowledge of technologies such as **Linux, Java and AWS**.
 
 ---
 
 ## 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,java,python,git,github,windows,linux,html,css" />
+  <img src="https://skillicons.dev/icons?i=postgres,java,python,git,github,linux,html,css" />
 </p>
+
+---
 
 ## 🎯 Foco profissional
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,java,linux,aws" />
 </p>
+
