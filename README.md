@@ -10,7 +10,7 @@
 
 ---
 
-## 👤 Sobre mim
+## ᴘᴛ
 
 Técnico em Informática para Internet pelo IFSP e estudante de Análise e Desenvolvimento de Sistemas na Universidade Cruzeiro do Sul.
 
@@ -18,7 +18,7 @@ Atualmente atuo com Suporte Técnico na Secretaria da Educação do Estado de S�
 
 ---
 
-## 🌎 About me
+## ᴇɴ
 
 IT Technician graduated from IFSP and Systems Analysis and Development student at Universidade Cruzeiro do Sul.
 
