@@ -14,7 +14,7 @@
 
 Técnico em Informática para Internet pelo IFSP e estudante de Análise e Desenvolvimento de Sistemas na Universidade Cruzeiro do Sul.
 
-Atualmente atuo com Suporte Técnico na Secretaria da Educação do Estado de São Paulo. Tenho direcionado minha carreira para **Banco de Dados**, enquanto amplio meus conhecimentos em tecnologias como **Linux, Java e AWS**.
+Atualmente atuo com Suporte Técnico na Secretaria da Educação do Estado de São Paulo. Tenho direcionado minha carreira para **Banco de Dados**, enquanto amplio meus conhecimentos em tecnologias como **Java e AWS**.
 
 ---
 
@@ -22,7 +22,7 @@ Atualmente atuo com Suporte Técnico na Secretaria da Educação do Estado de S�
 
 IT Technician graduated from IFSP and Systems Analysis and Development student at Universidade Cruzeiro do Sul.
 
-Currently working in Technical Support at the São Paulo State Department of Education. I am focusing my career on **Database Administration**, while expanding my knowledge of technologies such as **Linux, Java and AWS**.
+Currently working in Technical Support at the São Paulo State Department of Education. I am focusing my career on **Database Administration**, while expanding my knowledge of technologies such as **Java and AWS**.
 
 ---
 
